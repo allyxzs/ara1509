@@ -1,0 +1,42 @@
+{
+  "baseSalary": 5000,
+  "expectedNet": 3842.08,
+  "items": [
+    {
+      "label": "Overtime 50%",
+      "code": "OVERTIME",
+      "kind": "earning",
+      "amount": 340
+    },
+    {
+      "label": "INSS contribution",
+      "code": "INSS",
+      "kind": "deduction",
+      "amount": 518.82
+    },
+    {
+      "label": "Income tax withheld",
+      "code": "IRRF",
+      "kind": "deduction",
+      "amount": 412.1
+    },
+    {
+      "label": "Transport voucher",
+      "code": "VT",
+      "kind": "deduction",
+      "amount": 300
+    },
+    {
+      "label": "Health plan copay",
+      "code": "HEALTH",
+      "kind": "deduction",
+      "amount": 267
+    },
+    {
+      "label": "FGTS (shown as deduction)",
+      "code": "FGTS",
+      "kind": "deduction",
+      "amount": 0
+    }
+  ]
+}
